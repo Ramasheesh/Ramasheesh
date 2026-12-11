@@ -1,11 +1,44 @@
-<svg width="400" height="400" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
-  <circle cx="200" cy="200" r="178" fill="none" stroke="#C9A227" stroke-width="2" opacity="0.35"/>
-  <circle cx="200" cy="200" r="150" fill="#1F3864"/>
-  <text x="200" y="228" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="110" font-weight="700" fill="#FFFFFF">RC</text>
-  <path d="M110 274 L86 250 L110 226" fill="none" stroke="#C9A227" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M290 274 L314 250 L290 226" fill="none" stroke="#C9A227" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle r="7" fill="#C9A227">
-    <animateMotion dur="6s" repeatCount="indefinite"
-      path="M 200,22 A 178,178 0 1,1 199.9,22 Z" />
+<svg width="400" height="400" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="coreGrad" cx="0.35" cy="0.3" r="0.75">
+      <stop offset="0%" stop-color="#27477E" />
+      <stop offset="60%" stop-color="#1F3864" />
+      <stop offset="100%" stop-color="#0F1C36" />
+    </radialGradient>
+    <linearGradient id="goldCyan" x1="40" y1="40" x2="360" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F59E0B" />
+      <stop offset="50%" stop-color="#C9A227" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+    <filter id="lGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <circle cx="200" cy="200" r="180" stroke="url(#goldCyan)" stroke-width="2.5" stroke-dasharray="18 10 4 10" opacity="0.65">
+    <animateTransform attributeName="transform" type="rotate" from="0 200 200" to="360 200 200" dur="18s" repeatCount="indefinite" />
+  </circle>
+
+  <circle cx="200" cy="200" r="162" stroke="#C9A227" stroke-width="2" stroke-dasharray="60 22" opacity="0.45">
+    <animateTransform attributeName="transform" type="rotate" from="360 200 200" to="0 200 200" dur="12s" repeatCount="indefinite" />
+  </circle>
+
+  <circle cx="200" cy="200" r="144" fill="url(#coreGrad)" stroke="#C9A227" stroke-width="3" />
+  <circle cx="200" cy="200" r="132" stroke="#38BDF8" stroke-width="1" opacity="0.28" />
+
+  <text x="200" y="218" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="108" font-weight="800" fill="#FFFFFF" letter-spacing="2">RC</text>
+
+  <path d="M114 274 L88 248 L114 222" fill="none" stroke="#C9A227" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M286 274 L312 248 L286 222" fill="none" stroke="#38BDF8" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+
+  <circle r="8" fill="#F59E0B" filter="url(#lGlow)">
+    <animateMotion dur="6s" repeatCount="indefinite" path="M 200,20 A 180,180 0 1,1 199.9,20 Z" />
+  </circle>
+  <circle r="6" fill="#38BDF8" filter="url(#lGlow)">
+    <animateMotion dur="9s" repeatCount="indefinite" path="M 200,362 A 162,162 0 1,0 200.1,362 Z" />
   </circle>
 </svg>

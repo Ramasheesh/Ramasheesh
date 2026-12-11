@@ -1,0 +1,127 @@
+<svg width="1100" height="258" viewBox="0 0 1100 258" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cardGradL" x1="6" y1="6" x2="540" y2="252" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#111C33" />
+      <stop offset="100%" stop-color="#0D1528" />
+    </linearGradient>
+    <linearGradient id="cardGradR" x1="560" y1="6" x2="1094" y2="252" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#111C33" />
+      <stop offset="100%" stop-color="#0D1528" />
+    </linearGradient>
+    <linearGradient id="aiTopGrad" x1="0" y1="0" x2="534" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981" />
+      <stop offset="50%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#818CF8" />
+    </linearGradient>
+    <linearGradient id="beTopGrad" x1="560" y1="0" x2="1094" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+    <clipPath id="clipL">
+      <rect x="6" y="6" width="534" height="246" rx="18" />
+    </clipPath>
+    <clipPath id="clipR">
+      <rect x="560" y="6" width="534" height="246" rx="18" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Arial, sans-serif; }
+    .mono { font-family: 'Cascadia Code', 'Fira Code', 'SFMono-Regular', Consolas, monospace; }
+  </style>
+
+  <!-- LEFT BENTO CARD: AI ENGINEERING -->
+  <g clip-path="url(#clipL)">
+    <rect x="6" y="6" width="534" height="246" rx="18" fill="url(#cardGradL)" />
+    <rect x="6" y="6" width="534" height="3.5" fill="url(#aiTopGrad)" />
+  </g>
+  <rect x="6" y="6" width="534" height="246" rx="18" stroke="#1E293B" stroke-width="1.4" fill="none" />
+
+  <!-- Animated AI Core Icon -->
+  <g transform="translate(32, 30)">
+    <rect x="0" y="0" width="44" height="44" rx="12" fill="#172542" stroke="#263B63" stroke-width="1" />
+    <circle cx="22" cy="22" r="13" stroke="#10B981" stroke-width="1.5" stroke-dasharray="6 4" fill="none">
+      <animateTransform attributeName="transform" type="rotate" from="0 22 22" to="360 22 22" dur="10s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="22" cy="22" r="5" fill="#38BDF8">
+      <animate attributeName="r" values="4;6;4" dur="2s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  <text x="90" y="46" class="mono" font-size="11" font-weight="700" fill="#10B981" letter-spacing="1.4">01 / NEW CHAPTER</text>
+  <text x="90" y="69" class="sans" font-size="20" font-weight="800" fill="#F8FAFC">AI Engineering &amp; Agents</text>
+
+  <rect x="380" y="34" width="136" height="26" rx="13" fill="#0C2D28" stroke="#10B981" stroke-width="1" />
+  <circle cx="395" cy="47" r="3.5" fill="#10B981">
+    <animate attributeName="opacity" values="1;0.3;1" dur="1.5s" repeatCount="indefinite" />
+  </circle>
+  <text x="456" y="51" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#34D399">ACTIVE BUILD</text>
+
+  <!-- Left Card Content Rows -->
+  <g class="sans">
+    <circle cx="38" cy="112" r="3.5" fill="#10B981" />
+    <text x="52" y="116" font-size="13.5" font-weight="700" fill="#F8FAFC">Agentic Workflows &amp; MCP:</text>
+    <text x="228" y="116" font-size="13.5" font-weight="400" fill="#94A3B8">Tool-calling AI agents &amp; context pipelines</text>
+
+    <circle cx="38" cy="148" r="3.5" fill="#38BDF8" />
+    <text x="52" y="152" font-size="13.5" font-weight="700" fill="#F8FAFC">AI Ecosystem:</text>
+    <text x="152" y="152" font-size="13.5" font-weight="400" fill="#94A3B8">Claude Code · OpenAI Codex · Google Antigravity</text>
+
+    <circle cx="38" cy="184" r="3.5" fill="#F59E0B" />
+    <text x="52" y="188" font-size="13.5" font-weight="700" fill="#F8FAFC">Autonomous Bots:</text>
+    <text x="178" y="188" font-size="13.5" font-weight="400" fill="#94A3B8">Python + Selenium · n8n · Make · Google Colab</text>
+  </g>
+
+  <!-- Bottom Signal Bar Left -->
+  <rect x="32" y="216" width="484" height="6" rx="3" fill="#172542" />
+  <rect x="32" y="216" width="220" height="6" rx="3" fill="url(#aiTopGrad)">
+    <animate attributeName="x" values="32;296;32" dur="5.5s" repeatCount="indefinite" />
+  </rect>
+
+  <!-- RIGHT BENTO CARD: BACKEND & FULL-STACK -->
+  <g clip-path="url(#clipR)">
+    <rect x="560" y="6" width="534" height="246" rx="18" fill="url(#cardGradR)" />
+    <rect x="560" y="6" width="534" height="3.5" fill="url(#beTopGrad)" />
+  </g>
+  <rect x="560" y="6" width="534" height="246" rx="18" stroke="#1E293B" stroke-width="1.4" fill="none" />
+
+  <!-- Animated Backend Icon -->
+  <g transform="translate(586, 30)">
+    <rect x="0" y="0" width="44" height="44" rx="12" fill="#172542" stroke="#263B63" stroke-width="1" />
+    <rect x="11" y="11" width="22" height="7" rx="2.5" stroke="#F59E0B" stroke-width="1.5" fill="none" />
+    <rect x="11" y="24" width="22" height="7" rx="2.5" stroke="#38BDF8" stroke-width="1.5" fill="none" />
+    <circle cx="16" cy="14.5" r="1.5" fill="#10B981">
+      <animate attributeName="opacity" values="1;0.2;1" dur="1.2s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="16" cy="27.5" r="1.5" fill="#F59E0B">
+      <animate attributeName="opacity" values="0.2;1;0.2" dur="1.2s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  <text x="644" y="46" class="mono" font-size="11" font-weight="700" fill="#FBBF24" letter-spacing="1.4">02 / PRODUCTION CORE</text>
+  <text x="644" y="69" class="sans" font-size="20" font-weight="800" fill="#F8FAFC">Backend &amp; Full-Stack</text>
+
+  <rect x="934" y="34" width="136" height="26" rx="13" fill="#1E293B" stroke="#F59E0B" stroke-width="1" />
+  <text x="1002" y="51" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#FBBF24">2+ YRS CRAFT</text>
+
+  <!-- Right Card Content Rows -->
+  <g class="sans">
+    <circle cx="592" cy="112" r="3.5" fill="#F59E0B" />
+    <text x="606" y="116" font-size="13.5" font-weight="700" fill="#F8FAFC">API &amp; Auth Systems:</text>
+    <text x="744" y="116" font-size="13.5" font-weight="400" fill="#94A3B8">REST APIs, JWT auth, RBAC &amp; MVC architecture</text>
+
+    <circle cx="592" cy="148" r="3.5" fill="#38BDF8" />
+    <text x="606" y="152" font-size="13.5" font-weight="700" fill="#F8FAFC">Core Stack:</text>
+    <text x="688" y="152" font-size="13.5" font-weight="400" fill="#94A3B8">Node.js · Express · MongoDB · MySQL · React · TS</text>
+
+    <circle cx="592" cy="184" r="3.5" fill="#818CF8" />
+    <text x="606" y="188" font-size="13.5" font-weight="700" fill="#F8FAFC">Certified:</text>
+    <text x="676" y="188" font-size="13.5" font-weight="400" fill="#94A3B8">Python, Android, MERN, Node.js · Data Analytics</text>
+  </g>
+
+  <!-- Bottom Signal Bar Right -->
+  <rect x="586" y="216" width="484" height="6" rx="3" fill="#172542" />
+  <rect x="850" y="216" width="220" height="6" rx="3" fill="url(#beTopGrad)">
+    <animate attributeName="x" values="850;586;850" dur="5.5s" repeatCount="indefinite" />
+  </rect>
+</svg>
